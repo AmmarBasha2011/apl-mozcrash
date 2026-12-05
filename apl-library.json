@@ -1,0 +1,20 @@
+{
+  "name": "mozcrash",
+  "package": "mozcrash",
+  "version": "1.0.0",
+  "title": "مكتبة mozcrash — مكتبة mozcrash للغة APL للغة APL",
+  "description": "مكتبة mozcrash للغة APL. كلمات عربية للغة APL تلف حزمة mozcrash.",
+  "entry": "mozcrash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozcrash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozcrash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozcrash"
+}
