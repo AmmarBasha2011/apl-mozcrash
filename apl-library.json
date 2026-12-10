@@ -3,7 +3,7 @@
  "package": "mozcrash",
  "version": "1.0.0",
  "title": "مكتبة mozcrash للغة APL",
- "description": "مكتبة mozcrash للغة APL. كلمات عربية للغة APL تلف حزمة mozcrash.",
+ "description": "قراءة آثار انهيار العمليات من ملفات minidump بأسماء عربية: استثناءات Java وتقاريرها.",
  "entry": "mozcrash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
